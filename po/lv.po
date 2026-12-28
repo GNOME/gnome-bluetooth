@@ -6,21 +6,22 @@
 # Peteris Krisjanis <pecisk@gmail.com>, 2009.
 # Anita Reitere <nitalynx@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2011, 2012, 2013, 2014, 2016, 2017, 2019, 2022, 2024, 2025 Rūdofls Mazurs <rudolfs.mazurs@gmail.com>
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: bluez-gnome\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-bluetooth/issues\n"
-"POT-Creation-Date: 2025-04-10 22:07+0000\n"
-"PO-Revision-Date: 2025-05-01 21:53+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"POT-Creation-Date: 2026-04-17 18:37+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 "X-Launchpad-Export-Date: 2008-10-05 13:36+0000\n"
 
 #: lib/bluetooth-pairing-dialog.c:87 lib/bluetooth-pairing-dialog.c:94
@@ -31,11 +32,10 @@ msgstr "Apstiprināt Bluetooth PIN"
 #: lib/bluetooth-pairing-dialog.c:88
 #, c-format
 msgid "Please confirm the PIN that was entered on “%s”."
-msgstr "Lūdzu, apstipriniet PIN, kas tika ievadīta ierīcē “%s”."
+msgstr "Lūdzu, apstipriniet PIN, kas tika ievadīts ierīcē „%s”."
 
 #: lib/bluetooth-pairing-dialog.c:92 lib/bluetooth-pairing-dialog.c:105
 #: lib/bluetooth-pairing-dialog.c:153
-#| msgid "Confirm"
 msgid "C_onfirm"
 msgstr "_Apstiprināt"
 
@@ -45,18 +45,19 @@ msgid ""
 "Confirm the Bluetooth PIN for “%s”. This can usually be found in the "
 "device’s manual."
 msgstr ""
-"Apstiprināt “%s” Bluetooth PIN. To parasti var atrast ierīces rokasgrāmatā."
+"Apstipriniet ierīces „%s” Bluetooth PIN. To parasti var atrast ierīces "
+"rokasgrāmatā."
 
 #: lib/bluetooth-pairing-dialog.c:101
 #, c-format
 msgid "Pairing “%s”"
-msgstr "Drukā “%s”"
+msgstr "Sapāro ar „%s”"
 
 #: lib/bluetooth-pairing-dialog.c:109
 #, c-format
 msgid ""
 "Please confirm that the following PIN matches the one displayed on “%s”."
-msgstr "Lūdzu, apstipriniet, ka sekojošais PIN atbilst tam, kas ir uz “%s”."
+msgstr "Lūdzu, apstipriniet, ka šis PIN atbilst tam, kas parādīts ierīcē „%s”."
 
 #: lib/bluetooth-pairing-dialog.c:114
 msgid "Bluetooth Pairing Request"
@@ -65,7 +66,7 @@ msgstr "Bluetooth sapārošanas pieprasījums"
 #: lib/bluetooth-pairing-dialog.c:115
 #, c-format
 msgid "“%s” wants to pair with this device. Do you want to allow pairing?"
-msgstr "“%s” prasa sapārošanu ar šo datoru. Vai atļaut sapārošanu?"
+msgstr "„%s” prasa sapārošanu ar šo datoru. Vai atļaut sapārošanu?"
 
 #: lib/bluetooth-pairing-dialog.c:120
 msgid "Confirm Bluetooth Connection"
@@ -74,19 +75,20 @@ msgstr "Apstiprināt Bluetooth savienojumu"
 #: lib/bluetooth-pairing-dialog.c:121
 #, c-format
 msgid "“%s” wants to connect with this device. Do you want to allow it?"
-msgstr "“%s” prasa savienojumu ar šo datoru. Vai to atļaut?"
+msgstr "„%s” prasa savienojumu ar šo datoru. Vai to atļaut?"
 
 #: lib/bluetooth-pairing-dialog.c:129
 #, c-format
 msgid "Please enter the following PIN on “%s”."
-msgstr "Lūdzu, ievadiet šo PIN uz “%s”:"
+msgstr "Lūdzu, ievadiet šo PIN ierīcē „%s”."
 
 #: lib/bluetooth-pairing-dialog.c:132
 #, c-format
 msgid ""
 "Please enter the following PIN on “%s”. Then press “Return” on the keyboard."
 msgstr ""
-"Lūdzu, ievadiet šo PIN uz “%s”. Tad nospiediet tastatūras “Enter” taustiņu."
+"Lūdzu, ievadiet šo PIN ierīcē „%s”. Pēc tam nospiediet tastatūras taustiņu "
+"„Enter”."
 
 #: lib/bluetooth-pairing-dialog.c:137
 msgid ""
@@ -97,12 +99,10 @@ msgstr ""
 "jebkuru no baltajām pogām."
 
 #: lib/bluetooth-pairing-dialog.c:145
-#| msgid "Allow"
 msgid "_Allow"
 msgstr "_Atļaut"
 
 #: lib/bluetooth-pairing-dialog.c:148
-#| msgid "Dismiss"
 msgid "_Dismiss"
 msgstr "_Noraidīt"
 
@@ -112,7 +112,6 @@ msgid "_Cancel"
 msgstr "At_celt"
 
 #: lib/bluetooth-pairing-dialog.ui:23
-#| msgid "Accept"
 msgid "_Accept"
 msgstr "_Pieņemt"
 
@@ -145,7 +144,7 @@ msgid ""
 "Visible as “%s” and available for Bluetooth file transfers. Transferred "
 "files are placed in the <a href=\"%s\">Downloads</a> folder."
 msgstr ""
-"Redzams kā “%s” un pieejams Bluetooth datņu pārsūtīšanai. Pārsūtītās datnes "
+"Redzams kā „%s” un pieejams Bluetooth datņu pārsūtīšanai. Pārsūtītās datnes "
 "tiek novietotas mapē <a href=\"%s\">Lejupielādes</a>."
 
 #: lib/bluetooth-settings-widget.c:1303
@@ -158,7 +157,7 @@ msgid ""
 "“%s” will be removed from your saved devices. You will have to set it up "
 "again to use it."
 msgstr ""
-"“%s” tiks izņemta no saglabāto ierīču saraksta. Lai to atkal izmantotu, tā "
+"„%s” tiks noņemta no saglabāto ierīču saraksta. Lai to atkal izmantotu, tā "
 "būs vēlreiz jāiestata."
 
 #: lib/bluetooth-settings-widget.c:1312
@@ -169,7 +168,7 @@ msgstr "Ai_zmirst"
 #: lib/bluetooth-settings-obexpush.c:145
 #, c-format
 msgid "You received “%s” via Bluetooth"
-msgstr "Jūs caur Bluetooth saņēmāt “%s”"
+msgstr "Jūs caur Bluetooth saņēmāt „%s”"
 
 #: lib/bluetooth-settings-obexpush.c:147
 msgid "You received a file"
@@ -216,7 +215,8 @@ msgstr "Dators"
 msgid "Network"
 msgstr "Tīkls"
 
-#. translators: a hands-free headset, a combination of a single speaker with a microphone
+#. translators: a hands-free headset, a combination of a single speaker with a
+#. microphone
 #: lib/bluetooth-utils.c:65
 msgid "Headset"
 msgstr "Austiņas ar mikrofonu"
@@ -239,7 +239,7 @@ msgstr "Pele"
 
 #: lib/bluetooth-utils.c:75
 msgid "Camera"
-msgstr "Fotoaparāts"
+msgstr "Kamera"
 
 #: lib/bluetooth-utils.c:77
 msgid "Printer"
@@ -247,7 +247,7 @@ msgstr "Printeris"
 
 #: lib/bluetooth-utils.c:79
 msgid "Joypad"
-msgstr "Spēļu manipulators"
+msgstr "Spēļu kontrolleris"
 
 #: lib/bluetooth-utils.c:81
 msgid "Tablet"
@@ -271,7 +271,7 @@ msgstr "Displejs"
 
 #: lib/bluetooth-utils.c:91
 msgid "Wearable"
-msgstr "Valkājams"
+msgstr "Valkājama ierīce"
 
 #: lib/bluetooth-utils.c:93
 msgid "Toy"
@@ -315,7 +315,7 @@ msgstr "_Tastatūras iestatījumi"
 
 #: lib/settings.ui:123
 msgid "Send _Files…"
-msgstr "Sūtīt _datnes..."
+msgstr "Sūtīt _datnes…"
 
 #: lib/settings.ui:129
 msgid "_Forget Device…"
@@ -329,17 +329,17 @@ msgstr "Ierīces"
 msgid "Searching for devices…"
 msgstr "Meklē ierīces…"
 
-#: sendto/bluetooth-sendto.desktop.in:3
+#: sendto/bluetooth-sendto.desktop.in:2
 msgid "Bluetooth Transfer"
 msgstr "Bluetooth pārsūtīšana"
 
-#: sendto/bluetooth-sendto.desktop.in:4
+#: sendto/bluetooth-sendto.desktop.in:3
 msgid "Send files via Bluetooth"
-msgstr "Sūtīt datnes caur Bluetooth"
+msgstr "Sūtīt datnes, izmantojot Bluetooth"
 
 #: sendto/main.c:118
 msgid "An unknown error occurred"
-msgstr "Gadījās nezināma kļūda"
+msgstr "Radās nezināma kļūda"
 
 #: sendto/main.c:131
 msgid ""
@@ -353,33 +353,33 @@ msgstr ""
 #, c-format
 msgid "%'d second"
 msgid_plural "%'d seconds"
-msgstr[0] "%'d sekunde"
-msgstr[1] "%'d sekundes"
-msgstr[2] "%'d sekunžu"
+msgstr[0] "%'d sekunžu"
+msgstr[1] "%'d sekunde"
+msgstr[2] "%'d sekundes"
 
 #: sendto/main.c:369 sendto/main.c:382
 #, c-format
 msgid "%'d minute"
 msgid_plural "%'d minutes"
-msgstr[0] "%'d minūte"
-msgstr[1] "%'d minūtes"
-msgstr[2] "%'d minūšu"
+msgstr[0] "%'d minūšu"
+msgstr[1] "%'d minūte"
+msgstr[2] "%'d minūtes"
 
 #: sendto/main.c:380
 #, c-format
 msgid "%'d hour"
 msgid_plural "%'d hours"
-msgstr[0] "%'d stunda"
-msgstr[1] "%'d stundas"
-msgstr[2] "%'d stundu"
+msgstr[0] "%'d stundu"
+msgstr[1] "%'d stunda"
+msgstr[2] "%'d stundas"
 
 #: sendto/main.c:390
 #, c-format
 msgid "approximately %'d hour"
 msgid_plural "approximately %'d hours"
-msgstr[0] "apmēram %'d stunda"
-msgstr[1] "apmēram %'d stundas"
-msgstr[2] "apmēram %'d stundu"
+msgstr[0] "apmēram %'d stundu"
+msgstr[1] "apmēram %'d stunda"
+msgstr[2] "apmēram %'d stundas"
 
 #: sendto/main.c:403 sendto/main.c:503
 msgid "Connecting…"
@@ -425,8 +425,8 @@ msgstr "%d B/s"
 #, c-format
 msgid "%u transfer complete"
 msgid_plural "%u transfers complete"
-msgstr[0] "%u pārsūtīšana ir pabeigta"
-msgstr[1] "%u pārsūtīšanas ir pabeigtas"
+msgstr[0] "%u pārsūtīšanu ir pabeigts"
+msgstr[1] "%u pārsūtīšana ir pabeigta"
 msgstr[2] "%u pārsūtīšanas ir pabeigtas"
 
 #: sendto/main.c:659
@@ -435,7 +435,7 @@ msgstr "_Aizvērt"
 
 #: sendto/main.c:669
 msgid "There was an error"
-msgstr "Gadījās kļūdas"
+msgstr "Radās kļūda"
 
 #: sendto/main.c:693
 msgid "Choose files to send"
@@ -443,94 +443,24 @@ msgstr "Izvēlieties datnes, ko sūtīt"
 
 #: sendto/main.c:700
 msgid "Select"
-msgstr "Izvēlieties"
+msgstr "Izvēlēties"
 
 #: sendto/main.c:736
-msgid "Remote device to use"
-msgstr "Izmantojamā attālā ierīce"
+msgid "Remote device to use (required)"
+msgstr "Izmantojamā attālā ierīce (obligāti)"
 
 #: sendto/main.c:736
 msgid "ADDRESS"
 msgstr "ADRESE"
 
 #: sendto/main.c:738
-msgid "Remote device’s name"
-msgstr "Attālās ierīces nosaukums"
+msgid "Remote device’s name, used as a label in the UI"
+msgstr "Attālās ierīces nosaukums, ko izmanto kā etiķeti saskarnē"
 
 #: sendto/main.c:738
 msgid "NAME"
 msgstr "NOSAUKUMS"
 
-#~ msgid "Cancel"
-#~ msgstr "Atcelt"
-
-#, c-format
-#~ msgid "Remove “%s” from the list of devices?"
-#~ msgstr "Izņemt “%s” no ierīču saraksta?"
-
-#~ msgid "_Remove"
-#~ msgstr "_Izņemt"
-
-#~ msgid "Click to select device…"
-#~ msgstr "Spiediet, lai izvēlētos ierīci…"
-
-#~ msgid "_OK"
-#~ msgstr "_Labi"
-
-#~ msgid "No adapters available"
-#~ msgstr "Nav pieejamu adapteru"
-
-#~ msgid "Device"
-#~ msgstr "Ierīce"
-
-#~ msgid "All categories"
-#~ msgstr "Visas kategorijas"
-
-#~ msgid "Trusted"
-#~ msgstr "Uzticams"
-
-#~ msgid "Not paired or trusted"
-#~ msgstr "Ne sapārots, ne uzticams"
-
-#~ msgid "Paired or trusted"
-#~ msgstr "Sapārots vai uzticams"
-
-#~ msgid "Show:"
-#~ msgstr "Rādīt:"
-
-#~ msgid "Device _category:"
-#~ msgstr "Ierīces _kategorija:"
-
-#~ msgid "Select the device category to filter"
-#~ msgstr "Izvēlieties ierīču kategoriju atlasei"
-
-#~ msgid "Device _type:"
-#~ msgstr "Ierīces _tips:"
-
-#~ msgid "Select the device type to filter"
-#~ msgstr "Izvēlieties ierīču tipu atlasei"
-
-#~ msgid "Input devices (mice, keyboards, etc.)"
-#~ msgstr "Ievades ierīces (peles, tastatūras u.c.)"
-
-#~ msgid "Headphones, headsets and other audio devices"
-#~ msgstr "Austiņas un citas audio ierīces"
-
-#~ msgid "All types"
-#~ msgstr "Visi tipi"
-
-#~ msgid "Select device to send to"
-#~ msgstr "Izvēlieties ierīci, uz kuru sūtīt"
-
-#~ msgid "_Send"
-#~ msgstr "_Sūtīt"
-
-#~ msgid "[FILE…]"
-#~ msgstr "[DATNE…]"
-
-#~ msgid "Reveal File"
-#~ msgstr "Atklāt datni"
-
-#~ msgid "bluetooth"
-#~ msgstr "bluetooth"
-
+#: sendto/main.c:779
+msgid "The “--device” option is required, device selection is not supported."
+msgstr "Opcija „--device” ir obligāta; ierīces atlase netiek atbalstīta."
